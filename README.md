@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Emanuel Binyamin (@Be-Sharp)
+# Hi, I'm Emanuel Binyamin 
 
 **19-year-old B.Sc. Computer Science Student @ Technion**
 
