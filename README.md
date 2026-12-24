@@ -34,7 +34,7 @@
 *Prior experience:* ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square)
 
 ## Environments, Tools & Networking
-
+ 
 | Category | Tools & Protocols |
 | :--- | :--- |
 | **Operating Systems** | ![Windows 11](https://img.shields.io/badge/Windows_11-0078D4?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Ubuntu WSL2](https://img.shields.io/badge/Ubuntu_(WSL2)-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white) |
