@@ -46,5 +46,5 @@
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Emanuelbinyamin&show_icons=true&theme=github_dark&hide_border=true" alt="Emanuel's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Emanuelbinyamin&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Emanuelbinyami2n&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
 </p>
