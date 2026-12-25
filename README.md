@@ -17,7 +17,7 @@
 <img src="./assets/sec-toolbox.svg" width="100%" alt="ls ./toolbox" />
 
 **`os/`**<br>
-![Windows 11](https://img.shields.io/badge/Windows_11-0D1117?style=for-the-badge&labelColor=0D1117) ![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&labelColor=0D1117&logo=linux&logoColor=00FF9C) ![Ubuntu (WSL2)](https://img.shields.io/badge/Ubuntu_%28WSL2%29-0D1117?style=for-the-badge&labelColor=0D1117&logo=ubuntu&logoColor=00FF9C) ![Kali Linux](https://img.shields.io/badge/Kali_Linux-0D1117?style=for-the-badge&labelColor=0D1117&logo=kalilinux&logoColor=00FF9C)
+![Windows 11](https://img.shields.io/badge/Windows_11-0D1117?style=for-the-badge&labelColor=0D1117) ![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&labelColor=0D1117&logo=linux&logoColor=00FF9C) ![Ubuntu (WSL)](https://img.shields.io/badge/Ubuntu_%28WSL2%29-0D1117?style=for-the-badge&labelColor=0D1117&logo=ubuntu&logoColor=00FF9C) ![Kali Linux](https://img.shields.io/badge/Kali_Linux-0D1117?style=for-the-badge&labelColor=0D1117&logo=kalilinux&logoColor=00FF9C)
 
 **`editors/`**<br>
 ![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&labelColor=0D1117) ![CLion](https://img.shields.io/badge/CLion-0D1117?style=for-the-badge&labelColor=0D1117&logo=clion&logoColor=00FF9C) ![PyCharm](https://img.shields.io/badge/PyCharm-0D1117?style=for-the-badge&labelColor=0D1117&logo=pycharm&logoColor=00FF9C) ![Sublime Text 3](https://img.shields.io/badge/Sublime_Text_3-0D1117?style=for-the-badge&labelColor=0D1117&logo=sublimetext&logoColor=00FF9C) ![Notepad++](https://img.shields.io/badge/Notepad%2B%2B-0D1117?style=for-the-badge&labelColor=0D1117&logo=notepadplusplus&logoColor=00FF9C)
@@ -28,13 +28,6 @@
 **`network/`**<br>
 ![Wireshark](https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&labelColor=0D1117&logo=wireshark&logoColor=00FF9C) ![Nmap](https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge&labelColor=0D1117)
 
-<img src="./assets/sec-projects.svg" width="100%" alt="cat ./projects" />
-
-### [`matam-autotest`](https://github.com/Emanuelbinyamin/matam-autotest)
-
-Python CLI that automates the compile → test → Valgrind → git workflow for C++ homework in Technion course 234124 (Matam). Parallel test execution and character-level diffs.
-
-<a href="https://github.com/Emanuelbinyamin/matam-autotest"><img src="./profile/pin-matam.svg" alt="matam-autotest repository card" /></a>
 
 <img src="./assets/sec-stats.svg" width="100%" alt="./stats --live" />
 
