@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 228" width="900" height="228">
+<style>text{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px}</style>
+<rect x="1" y="1" width="898" height="226" rx="12" fill="#0D1117" stroke="#00FF9C" stroke-opacity=".4"/>
+<text x="22" y="35" fill="#00FF9C" font-size="17">root@emanuel:~# ./chess --user digamergames</text>
+<g transform="translate(21 58)">
+<rect width="204" height="150" rx="10" fill="#111A22" stroke="#00FF9C" stroke-opacity=".7"/>
+<text x="16" y="28" fill="#00FF9C" font-weight="700">RAPID</text>
+<text x="16" y="72" fill="#FFF" font-size="34" font-weight="800">1612</text>
+<text x="16" y="96" fill="#8B949E">best: 1701</text>
+<text x="16" y="118" fill="#C9D1D9">W 1152 L 1030 D 102</text>
+<rect x="16" y="130" width="172" height="6" rx="3" fill="#21262D"/>
+<rect x="16" y="130" width="86.8" height="6" rx="3" fill="#00FF9C">
+<animate attributeName="width" from="0" to="86.8" dur="1.5s"/></rect></g><g transform="translate(239 58)">
+<rect width="204" height="150" rx="10" fill="#111A22" stroke="#FFD43B" stroke-opacity=".7"/>
+<text x="16" y="28" fill="#FFD43B" font-weight="700">BLITZ</text>
+<text x="16" y="72" fill="#FFF" font-size="34" font-weight="800">1715</text>
+<text x="16" y="96" fill="#8B949E">best: 1738</text>
+<text x="16" y="118" fill="#C9D1D9">W 674 L 579 D 55</text>
+<rect x="16" y="130" width="172" height="6" rx="3" fill="#21262D"/>
+<rect x="16" y="130" width="88.6" height="6" rx="3" fill="#FFD43B">
+<animate attributeName="width" from="0" to="88.6" dur="1.5s"/></rect></g><g transform="translate(457 58)">
+<rect width="204" height="150" rx="10" fill="#111A22" stroke="#FF2A6D" stroke-opacity=".7"/>
+<text x="16" y="28" fill="#FF2A6D" font-weight="700">BULLET</text>
+<text x="16" y="72" fill="#FFF" font-size="34" font-weight="800">1728</text>
+<text x="16" y="96" fill="#8B949E">best: 1810</text>
+<text x="16" y="118" fill="#C9D1D9">W 2089 L 1963 D 178</text>
+<rect x="16" y="130" width="172" height="6" rx="3" fill="#21262D"/>
+<rect x="16" y="130" width="84.9" height="6" rx="3" fill="#FF2A6D">
+<animate attributeName="width" from="0" to="84.9" dur="1.5s"/></rect></g><g transform="translate(675 58)">
+<rect width="204" height="150" rx="10" fill="#111A22" stroke="#00E5FF" stroke-opacity=".7"/>
+<text x="16" y="28" fill="#00E5FF" font-weight="700">DAILY</text>
+<text x="16" y="72" fill="#FFF" font-size="34" font-weight="800">1303</text>
+<text x="16" y="96" fill="#8B949E">best: 1428</text>
+<text x="16" y="118" fill="#C9D1D9">W 2 L 1 D 0</text>
+<rect x="16" y="130" width="172" height="6" rx="3" fill="#21262D"/>
+<rect x="16" y="130" width="114.7" height="6" rx="3" fill="#00E5FF">
+<animate attributeName="width" from="0" to="114.7" dur="1.5s"/></rect></g></svg>
