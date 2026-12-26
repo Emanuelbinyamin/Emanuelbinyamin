@@ -18,6 +18,8 @@
 
 <img src="./assets/sec-stats.svg" width="100%" alt="./stats --live" />
 
+<img src="./profile/chess.svg" width="100%" alt="Chess.com ratings" />
+
 <div align="center">
   <img height="170" src="./profile/stats.svg" alt="GitHub stats" />
   <img height="170" src="./profile/top-langs.svg" alt="Top languages" />
@@ -27,5 +29,4 @@
     <img src="./profile/snake.svg" width="100%" alt="Contribution graph snake animation" />
   </picture>
 </div>
-
 <img src="./assets/footer.svg" width="100%" alt="Connection closed" />
