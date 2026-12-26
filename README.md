@@ -27,6 +27,5 @@
     <img src="./profile/snake.svg" width="100%" alt="Contribution graph snake animation" />
   </picture>
 </div>
-<img src="./profile/chess.svg" width="100%" alt="Chess.com ratings" />
 
 <img src="./assets/footer.svg" width="100%" alt="Connection closed" />
