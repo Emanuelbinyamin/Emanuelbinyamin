@@ -28,4 +28,6 @@
   </picture>
 </div>
 ![Chess.com Stats](https://chess-stats.vercel.app/api?username=digamergames&theme=dark)
+<img src="./profile/chess.svg" width="100%" alt="Chess.com ratings" />
+
 <img src="./assets/footer.svg" width="100%" alt="Connection closed" />
