@@ -19,7 +19,7 @@
 <path d="M12 2c3 2 4 5 4 9v8H8v-8c0-4 1-7 4-9zM8 16h8M7 22h10" transform="translate(14 12) scale(1.35)" fill="none" stroke="#FF2A6D"
  stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="56" y="34" fill="#FF2A6D" font-size="17" font-weight="700">BULLET</text>
-<text x="16" y="88" fill="#FFF" font-size="40" font-weight="800">1756</text><text x="16" y="112" fill="#8B949E" font-size="14">best: 1862</text><text x="16" y="134" fill="#C9D1D9" font-size="14">W 2277 L 2142 D 196</text><rect x="16" y="146" width="172" height="6" rx="3" fill="#21262D"/><rect x="16" y="146" width="84.9" height="6" rx="3" fill="#FF2A6D"><animate attributeName="width" from="0" to="84.9" dur="1.5s"/></rect></g><g transform="translate(675 86)">
+<text x="16" y="88" fill="#FFF" font-size="40" font-weight="800">1747</text><text x="16" y="112" fill="#8B949E" font-size="14">best: 1862</text><text x="16" y="134" fill="#C9D1D9" font-size="14">W 2277 L 2143 D 197</text><rect x="16" y="146" width="172" height="6" rx="3" fill="#21262D"/><rect x="16" y="146" width="84.8" height="6" rx="3" fill="#FF2A6D"><animate attributeName="width" from="0" to="84.8" dur="1.5s"/></rect></g><g transform="translate(675 86)">
 <rect width="204" height="166" rx="10" fill="#111A22" stroke="#00E5FF" stroke-width="1.5"/>
 <path d="M4 7h5a3 3 0 1 1 6 0h5v5a3 3 0 1 0 0 6v3H4z" transform="translate(14 12) scale(1.35)" fill="none" stroke="#00E5FF"
  stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
